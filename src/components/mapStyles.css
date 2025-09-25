@@ -1,0 +1,51 @@
+/* Tooltip branco para municípios acertados */
+.municipio-tooltip-acertado {
+  background: #fff !important;
+  color: #222 !important;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  padding: 4px 10px;
+  border: 1px solid #1E90FF;
+}
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+.map-container {
+  height: 100vh;
+  width: 100%;
+}
+
+.map-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+
+.info-box {
+  background: white;
+  color: #333;
+  padding: 12px 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  font-size: 16px;
+  text-align: center;
+  margin-top: 12px;
+  width: 10vw;
+}
+
+.municipio-blink {
+  animation: blink 0.6s steps(2, start) infinite;
+}
+
+@keyframes blink {
+  0% { fill: yellow; stroke: orange; }
+  50% { fill: orange; stroke: yellow; }
+  100% { fill: yellow; stroke: orange; }
+}
